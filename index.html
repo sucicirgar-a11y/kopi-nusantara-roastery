@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self' https://wa.me; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Kopi Nusantara Roastery — Katalog Biji Kopi &amp; Pesanan Langsung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#F6F1E9] text-[#262A1E] antialiased selection:bg-[#D87355] selection:text-white">
+  <header class="sticky top-0 z-40 border-b border-[#5C6B4B]/20 bg-[#F6F1E9]/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#beranda" class="flex items-center gap-3 rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#D87355]">
+        <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#5C6B4B] font-serif text-lg font-bold text-[#F6F1E9] shadow-sm">KN</span>
+        <div>
+          <span class="block font-serif text-lg font-bold tracking-tight text-[#262A1E]">Kopi Nusantara</span>
+          <span class="block text-xs font-medium tracking-wide text-[#5C6B4B]">Roastery &amp; Specialty Beans</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden items-center gap-7 text-sm font-semibold text-[#262A1E] md:flex">
+        <a href="#beranda" class="transition hover:text-[#D87355]">Beranda</a>
+        <a href="#tentang" class="transition hover:text-[#D87355]">Tentang Kami</a>
+        <a href="#katalog" class="transition hover:text-[#D87355]">Katalog Kopi</a>
+        <a href="#kontak" class="transition hover:text-[#D87355]">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="cartToggleBtn" type="button" aria-label="Buka keranjang belanja" class="inline-flex min-h-[44px] items-center gap-2 rounded-2xl bg-[#5C6B4B] px-4 py-2 text-sm font-semibold text-[#F6F1E9] shadow-sm transition hover:bg-[#49563B] focus:outline-none focus:ring-2 focus:ring-[#D87355]">
+          <span>Keranjang</span>
+          <span id="cartBadge" class="inline-flex h-6 min-w-[24px] items-center justify-center rounded-full bg-[#D87355] px-1.5 text-xs font-bold text-white">0</span>
+        </button>
+
+        <button id="menuToggleBtn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu" class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-2xl border border-[#5C6B4B]/30 bg-[#F6F1E9] text-[#262A1E] transition hover:bg-[#5C6B4B]/10 focus:outline-none focus:ring-2 focus:ring-[#D87355] md:hidden">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-[#5C6B4B]/15 bg-[#F6F1E9] px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-2 text-sm font-semibold">
+        <a href="#beranda" class="mobile-nav-link min-h-[44px] flex items-center rounded-xl px-3 hover:bg-[#5C6B4B]/10">Beranda</a>
+        <a href="#tentang" class="mobile-nav-link min-h-[44px] flex items-center rounded-xl px-3 hover:bg-[#5C6B4B]/10">Tentang Kami</a>
+        <a href="#katalog" class="mobile-nav-link min-h-[44px] flex items-center rounded-xl px-3 hover:bg-[#5C6B4B]/10">Katalog Kopi</a>
+        <a href="#kontak" class="mobile-nav-link min-h-[44px] flex items-center rounded-xl px-3 hover:bg-[#5C6B4B]/10">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="mx-auto max-w-6xl px-4 pt-8 pb-14 sm:px-6 sm:pt-12 sm:pb-20">
+      <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-7">
+          <span class="inline-flex items-center gap-2 rounded-full bg-[#5C6B4B]/15 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#5C6B4B]">
+            Sangrai Mingguan • Langsung dari Petani Nusantara
+          </span>
+          <h1 class="font-serif text-4xl font-bold leading-tight text-[#262A1E] sm:text-5xl lg:text-[3.35rem]">
+            Karakter Asli Tanah Nusantara dalam Setiap Seduhan
+          </h1>
+          <p class="max-w-xl text-base leading-relaxed text-[#464D3B] sm:text-lg">
+            Kami menyangrai biji kopi pilihan dari Gayo, Kintamani, Toraja, dan Temanggung dalam batch kecil agar aroma, manis alami, dan kejernihan rasa tetap terjaga hingga ke cangkir Anda.
+          </p>
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#katalog" class="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-[#D87355] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#C26043] focus:outline-none focus:ring-2 focus:ring-[#5C6B4B]">
+              Jelajahi Katalog Kopi
+            </a>
+            <a href="#tentang" class="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-[#5C6B4B]/35 bg-white/70 px-6 py-3 text-sm font-semibold text-[#262A1E] transition hover:bg-[#5C6B4B]/10 focus:outline-none focus:ring-2 focus:ring-[#D87355]">
+              Proses Sangrai Kami
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-3 pt-3">
+            <div class="rounded-2xl border border-[#5C6B4B]/15 bg-white/70 p-3.5">
+              <p class="font-serif text-xl font-bold text-[#5C6B4B] sm:text-2xl">12+</p>
+              <p class="text-xs font-medium text-[#464D3B]">Origin Daerah</p>
+            </div>
+            <div class="rounded-2xl border border-[#5C6B4B]/15 bg-white/70 p-3.5">
+              <p class="font-serif text-xl font-bold text-[#5C6B4B] sm:text-2xl">48 Jam</p>
+              <p class="text-xs font-medium text-[#464D3B]">Maksimal Kirim</p>
+            </div>
+            <div class="rounded-2xl border border-[#5C6B4B]/15 bg-white/70 p-3.5">
+              <p class="font-serif text-xl font-bold text-[#D87355] sm:text-2xl">100%</p>
+              <p class="text-xs font-medium text-[#464D3B]">Biji Murni Pilihan</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="overflow-hidden rounded-3xl border border-[#5C6B4B]/20 bg-[#5C6B4B] p-3 shadow-md">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Biji kopi sangrai hangat dalam wadah kayu di Kopi Nusantara Roastery" class="h-80 w-full rounded-2xl object-cover sm:h-96" />
+            <div class="mt-3 flex items-center justify-between px-2 pb-1 text-[#F6F1E9]">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-[#F6F1E9]/75">Batch Unggulan</p>
+                <p class="font-serif text-base font-semibold">Gayo Pantan Musara Honey</p>
+              </div>
+              <span class="rounded-xl bg-[#D87355] px-3 py-1 text-xs font-bold text-white">Medium Roast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="bg-[#5C6B4B] py-14 text-[#F6F1E9] sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
+          <div class="space-y-4 lg:col-span-5">
+            <span class="inline-block rounded-full bg-[#F6F1E9]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#F6F1E9]">
+              Tentang Kami
+            </span>
+            <h2 class="font-serif text-3xl font-bold leading-snug sm:text-4xl">
+              Menghubungkan Kebun Dataran Tinggi dengan Meja Seduh Harian Anda
+            </h2>
+          </div>
+          <div class="space-y-4 text-sm leading-relaxed text-[#F6F1E9]/90 sm:text-base lg:col-span-7">
+            <p>
+              <strong>Kopi Nusantara Roastery</strong> berdiri dengan misi sederhana: menghadirkan biji kopi Nusantara yang transparan asal-usulnya, disangrai sesuai profil karakter varietas, dan siap diseduh baik untuk penikmat rumahan maupun kedai skala kecil.
+            </p>
+            <p>
+              Setiap lot melewati sortasi ketat dan pencatatan kurva suhu sangrai. Anda dapat memesan dalam bentuk biji utuh (<em>whole bean</em>) maupun digiling sesuai metode seduh favorit—mulai dari V60, tubruk, hingga espresso.
+            </p>
+            <div class="grid gap-4 pt-2 sm:grid-cols-2">
+              <div class="rounded-2xl bg-[#F6F1E9]/10 p-4">
+                <h3 class="font-serif text-base font-bold text-white">Sangrai Sesuai Pesanan</h3>
+                <p class="mt-1 text-xs leading-relaxed text-[#F6F1E9]/85 sm:text-sm">Dikemas dengan katup satu arah (*one-way valve*) untuk menjaga kesegaran aroma pasca-sangrai.</p>
+              </div>
+              <div class="rounded-2xl bg-[#F6F1E9]/10 p-4">
+                <h3 class="font-serif text-base font-bold text-white">Pemesanan Langsung WA</h3>
+                <p class="mt-1 text-xs leading-relaxed text-[#F6F1E9]/85 sm:text-sm">Susun keranjang belanja Anda lalu kirim rincian pesanan langsung ke tim roastery melalui WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+      <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div>
+          <span class="inline-block rounded-full bg-[#D87355]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#D87355]">
+            Katalog Pilihan
+          </span>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-[#262A1E] sm:text-4xl">Biji Kopi Nusantara</h2>
+          <p class="mt-1.5 text-sm text-[#464D3B] sm:text-base">Filter berdasarkan jenis kopi, tingkat sangrai, atau cari asal daerah dan catatan rasa.</p>
+        </div>
+
+        <div class="w-full md:w-80">
+          <label for="searchInput" class="sr-only">Cari biji kopi</label>
+          <input id="searchInput" type="search" placeholder="Cari origin, rasa, atau nama kopi..." class="min-h-[46px] w-full rounded-2xl border border-[#5C6B4B]/30 bg-white px-4 py-2.5 text-sm text-[#262A1E] placeholder-[#6B7260] shadow-sm focus:border-[#D87355] focus:outline-none focus:ring-2 focus:ring-[#D87355]/30" />
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-4 rounded-3xl border border-[#5C6B4B]/15 bg-white/75 p-4 sm:flex-row sm:items-center sm:justify-between">
+        <div id="categoryFilters" class="flex flex-wrap gap-2" role="group" aria-label="Filter kategori kopi">
+          <button type="button" data-category="Semua" class="cat-btn active min-h-[40px] rounded-xl bg-[#5C6B4B] px-4 py-2 text-xs font-bold text-white transition sm:text-sm">Semua</button>
+          <button type="button" data-category="Arabika" class="cat-btn min-h-[40px] rounded-xl bg-[#F6F1E9] px-4 py-2 text-xs font-semibold text-[#262A1E] transition hover:bg-[#5C6B4B]/15 sm:text-sm">Arabika</button>
+          <button type="button" data-category="Robusta" class="cat-btn min-h-[40px] rounded-xl bg-[#F6F1E9] px-4 py-2 text-xs font-semibold text-[#262A1E] transition hover:bg-[#5C6B4B]/15 sm:text-sm">Robusta</button>
+          <button type="button" data-category="House Blend" class="cat-btn min-h-[40px] rounded-xl bg-[#F6F1E9] px-4 py-2 text-xs font-semibold text-[#262A1E] transition hover:bg-[#5C6B4B]/15 sm:text-sm">House Blend</button>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <label for="roastFilter" class="text-xs font-semibold text-[#464D3B] sm:text-sm">Roast:</label>
+          <select id="roastFilter" class="min-h-[40px] rounded-xl border border-[#5C6B4B]/30 bg-[#F6F1E9] px-3 py-2 text-xs font-semibold text-[#262A1E] focus:border-[#D87355] focus:outline-none sm:text-sm">
+            <option value="Semua">Semua Roast</option>
+            <option value="Light-Medium">Light-Medium</option>
+            <option value="Medium">Medium</option>
+            <option value="Medium-Dark">Medium-Dark</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="catalogGrid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+
+      <div id="emptyCatalogState" class="mt-8 hidden rounded-3xl border border-dashed border-[#5C6B4B]/35 bg-white/60 p-10 text-center">
+        <p class="font-serif text-xl font-bold text-[#262A1E]">Biji kopi tidak ditemukan</p>
+        <p class="mt-1 text-sm text-[#464D3B]">Coba ubah kata kunci pencarian atau reset filter kategori.</p>
+        <button id="resetFiltersBtn" type="button" class="mt-4 inline-flex min-h-[42px] items-center justify-center rounded-2xl bg-[#D87355] px-5 py-2 text-sm font-bold text-white transition hover:bg-[#C26043]">
+          Reset Filter
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="border-t border-[#5C6B4B]/20 bg-[#262A1E] py-12 text-[#F6F1E9]">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3">
+      <div class="space-y-3">
+        <h2 class="font-serif text-xl font-bold text-white">Kopi Nusantara Roastery</h2>
+        <p class="text-sm leading-relaxed text-[#F6F1E9]/80">
+          Penyedia biji kopi sangrai segar Nusantara untuk kebutuhan rumah tangga, kantor, dan kedai kopi.
+        </p>
+      </div>
+      <div class="space-y-2 text-sm text-[#F6F1E9]/85">
+        <p class="font-bold uppercase tracking-wider text-xs text-[#D87355]">Jam Operasional Sangrai</p>
+        <p>Senin – Sabtu: 08.00 – 17.00 WIB</p>
+        <p>Pengiriman: Senin – Sabtu (konfirmasi sebelum 14.00 WIB)</p>
+      </div>
+      <div class="space-y-2 text-sm text-[#F6F1E9]/85">
+        <p class="font-bold uppercase tracking-wider text-xs text-[#D87355]">Layanan Pemesanan</p>
+        <p>WhatsApp Roastery: +62 812-6000-4589</p>
+        <p>Email: halo@kopinusantaramail.example</p>
+      </div>
+    </div>
+    <div class="mx-auto mt-8 max-w-6xl border-t border-white/10 px-4 pt-6 text-center text-xs text-[#F6F1E9]/65 sm:px-6">
+      &copy; <span id="yearSpan">2026</span> Kopi Nusantara Roastery. Seluruh hak cipta dilindungi.
+    </div>
+  </footer>
+
+  <div id="cartDrawerBackdrop" class="fixed inset-0 z-50 hidden bg-black/45 backdrop-blur-xs transition-opacity" aria-hidden="true"></div>
+
+  <aside id="cartDrawer" aria-label="Keranjang Belanja" aria-modal="true" role="dialog" class="fixed top-0 right-0 z-50 flex h-full w-full max-w-md translate-x-full flex-col bg-[#F6F1E9] text-[#262A1E] shadow-2xl transition-transform duration-300">
+    <div class="flex items-center justify-between border-b border-[#5C6B4B]/20 px-5 py-4">
+      <div>
+        <h2 class="font-serif text-xl font-bold">Keranjang Pesanan</h2>
+        <p class="text-xs text-[#464D3B]">Tersimpan otomatis di browser Anda</p>
+      </div>
+      <button id="closeCartBtn" type="button" aria-label="Tutup keranjang belanja" class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-2xl border border-[#5C6B4B]/25 text-[#262A1E] transition hover:bg-[#5C6B4B]/10 focus:outline-none focus:ring-2 focus:ring-[#D87355]">
+        &#10005;
+      </button>
+    </div>
+
+    <div id="cartItemsContainer" class="flex-1 space-y-3 overflow-y-auto px-5 py-4"></div>
+
+    <div class="border-t border-[#5C6B4B]/20 bg-white/80 p-5">
+      <div class="mb-4 flex items-center justify-between">
+        <span class="text-sm font-semibold text-[#464D3B]">Total Estimasi</span>
+        <span id="cartTotalText" class="font-serif text-xl font-bold text-[#262A1E]">Rp0</span>
+      </div>
+
+      <form id="checkoutForm" class="space-y-3" novalidate>
+        <div>
+          <label for="customerName" class="block text-xs font-bold uppercase tracking-wide text-[#464D3B]">Nama Penerima *</label>
+          <input id="customerName" name="customerName" type="text" required maxlength="80" placeholder="Contoh: Rana Shofa" class="mt-1 min-h-[42px] w-full rounded-xl border border-[#5C6B4B]/30 bg-[#F6F1E9] px-3.5 py-2 text-sm text-[#262A1E] focus:border-[#D87355] focus:outline-none" />
+        </div>
+        <div>
+          <label for="customerAddress" class="block text-xs font-bold uppercase tracking-wide text-[#464D3B]">Alamat / Catatan Pengiriman *</label>
+          <input id="customerAddress" name="customerAddress" type="text" required maxlength="160" placeholder="Kota / Kecamatan &amp; catatan pengiriman" class="mt-1 min-h-[42px] w-full rounded-xl border border-[#5C6B4B]/30 bg-[#F6F1E9] px-3.5 py-2 text-sm text-[#262A1E] focus:border-[#D87355] focus:outline-none" />
+        </div>
+        <button id="whatsappCheckoutBtn" type="submit" class="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl bg-[#D87355] px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#C26043] focus:outline-none focus:ring-2 focus:ring-[#5C6B4B]">
+          Pesan via WhatsApp
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <div id="toastContainer" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 z-50 flex w-full max-w-sm -translate-x-1/2 flex-col gap-2 px-4"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
